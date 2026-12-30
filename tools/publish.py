@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""협력업체용 「주간 안전 착안사항」 두 화면을 게시용으로 넣는다.
+"""협력업체용 「주간 산업재해예방리포트」 두 화면을 게시용으로 넣는다.
 
 사용법:
     python3 tools/publish.py "<배전 화면.html>" "<송변전 화면.html>"
@@ -23,14 +23,14 @@ MARK = "<!-- preview -->"
 
 
 def head_tags(slug, name):
-    title = f"[{name}] 주간 안전 착안사항"
+    title = f"[{name}] 주간 산업재해예방리포트"
     return "\n".join([
         MARK,
         f"<title>{title}</title>",
         f'<meta name="description" content="{DESC}">',
         '<meta name="robots" content="noindex,nofollow">',
         '<meta property="og:type" content="website">',
-        '<meta property="og:site_name" content="주간 안전 착안사항">',
+        '<meta property="og:site_name" content="주간 산업재해예방리포트">',
         f'<meta property="og:title" content="{title}">',
         f'<meta property="og:description" content="{DESC}">',
         f'<meta property="og:url" content="{BASE}/{slug}/">',
